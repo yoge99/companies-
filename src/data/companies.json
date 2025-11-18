@@ -1,0 +1,22 @@
+[
+  { "id": 1, "name": "TechNova Solutions", "location": "Hyderabad", "industry": "Software" },
+  { "id": 2, "name": "GreenLeaf Industries", "location": "Bangalore", "industry": "Manufacturing" },
+  { "id": 3, "name": "Skyline Web Services", "location": "Chennai", "industry": "IT Services" },
+  { "id": 4, "name": "BlueHarbor Analytics", "location": "Hyderabad", "industry": "Data Analytics" },
+  { "id": 5, "name": "UrbanEdge Retail", "location": "Delhi", "industry": "E-Commerce" },
+  { "id": 6, "name": "CloudSphere Technologies", "location": "Pune", "industry": "Cloud Computing" },
+  { "id": 7, "name": "BrightPath Education", "location": "Hyderabad", "industry": "EdTech" },
+  { "id": 8, "name": "FreshWave Organics", "location": "Bangalore", "industry": "Food & Beverages" },
+  { "id": 9, "name": "SecureGuard Systems", "location": "Mumbai", "industry": "Cybersecurity" },
+  { "id": 10, "name": "AeroLift Logistics", "location": "Chennai", "industry": "Logistics" },
+  { "id": 11, "name": "MediCure Pharma", "location": "Hyderabad", "industry": "Healthcare" },
+  { "id": 12, "name": "NovaBuild Infra", "location": "Delhi", "industry": "Construction" },
+  { "id": 13, "name": "PixelCraft Studios", "location": "Pune", "industry": "Design" },
+  { "id": 14, "name": "FinWise Capital", "location": "Mumbai", "industry": "Finance" },
+  { "id": 15, "name": "AutoPrime Motors", "location": "Chennai", "industry": "Automotive" },
+  { "id": 16, "name": "CodeQuotient Labs", "location": "Bangalore", "industry": "Software" },
+  { "id": 17, "name": "RapidServe Hospitality", "location": "Hyderabad", "industry": "Hospitality" },
+  { "id": 18, "name": "ZenWorks Consulting", "location": "Delhi", "industry": "Consulting" },
+  { "id": 19, "name": "VistaPower Solutions", "location": "Pune", "industry": "Energy" },
+  { "id": 20, "name": "AquaPure Technologies", "location": "Bangalore", "industry": "Water Management" }
+]
